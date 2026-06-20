@@ -1,0 +1,4 @@
+owner: tetrio
+repo: tetrio-desktop
+provider: github
+updaterCacheDirName: tetrio-desktop-updater
